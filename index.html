@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sinister Client — Step into the void</title>
+  <meta name="description" content="Sinister Client is a Minecraft visual client with cinematic reflections, bloom, tonemapping and a fully themeable interface.">
+  <meta name="theme-color" content="#040404">
+  <meta property="og:title" content="Sinister Client — Step into the void">
+  <meta property="og:description" content="Cinematic visuals for Minecraft. Reflections, bloom, tonemapping and a UI that disappears into the dark.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="logo.png">
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- backdrop: black hole shader + dimming veil + film grain -->
+  <canvas id="void" aria-hidden="true"></canvas>
+  <div class="hole-fallback" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Sinister Client home">
+      <span class="brand-mark"><img src="logo.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Sc',className:'mark-fallback'}))"></span>
+      <span class="brand-name">Sinister Client</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#modules">Modules</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" data-link="buy" href="#pricing">Get access</a>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot"></span>Minecraft visual client</p>
+          <h1 class="title" aria-label="Step into the void.">
+            <span class="line"><span>Step into</span></span>
+            <span class="line"><span>the <em>void.</em></span></span>
+          </h1>
+          <p class="lead reveal">Cinematic reflections, bloom and tonemapping, wrapped in an interface that disappears into the dark. Sinister Client turns Minecraft into something you can't look away from.</p>
+          <div class="cta reveal">
+            <a class="btn btn-primary btn-lg magnetic" data-link="buy" href="#pricing"><span>Get Sinister Client</span></a>
+            <a class="btn btn-ghost btn-lg magnetic" href="#gallery"><span>See it in action</span></a>
+          </div>
+          <dl class="stats reveal">
+            <div><dt data-count="80" data-suffix="+">0</dt><dd>Modules</dd></div>
+            <div><dt data-count="29" data-suffix="">0</dt><dd>Visual effects</dd></div>
+            <div><dt data-count="500" data-suffix="°">0</dt><dd>Max FOV</dd></div>
+          </dl>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#features" aria-label="Scroll to features"><span></span></a>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker reveal">Features</p>
+          <h2 class="h2 reveal">Light that behaves.<br><span class="soft">Shadows that mean it.</span></h2>
+        </header>
+
+        <div class="bento stagger">
+          <article class="card c-a reveal">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <h3>Cinematic visuals</h3>
+            <p>A full post-processing stack that makes every frame look composed. Tune each effect on its own or stack them for a complete look.</p>
+            <div class="chips">
+              <span class="chip">Bloom</span><span class="chip">Reflections</span><span class="chip">Wet Surfaces</span>
+              <span class="chip">Lighting</span><span class="chip">Ambient Occlusion</span><span class="chip">Color Grading</span>
+              <span class="chip">Tonemapping</span><span class="chip">Lens &amp; Film</span>
+            </div>
+          </article>
+
+          <article class="card c-b reveal fov-card">
+            <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 20L12 4l9 16"/><path d="M7.5 12h9"/></svg></div>
+            <h3>Extended FOV</h3>
+            <p>Push your field of view far past vanilla's limit, all the way to 500.</p>
+          </article>
+
+          <article class="card c-c reveal">
+            <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+            <h3>Atmosphere</h3>
+            <p>Custom skies, clouds, fog, aurora, sun and moon, rain and weather.</p>
+          </article>
+
+          <article class="card c-d reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><circle cx="6" cy="8" r="1.4"/><circle cx="14" cy="5" r="1.4"/><circle cx="18" cy="13" r="1.4"/><circle cx="9" cy="17" r="1.4"/><circle cx="15" cy="19" r="1.4"/></svg></div>
+            <h3>Particles</h3>
+            <p>Fireflies, glowing and ambient particles, motion trails, jump circles, halo crown.</p>
+          </article>
+
+          <article class="card c-e reveal">
+            <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10.5" r="1"/></svg></div>
+            <h3>Themeable UI</h3>
+            <p>Pick a theme or build your own accent colours.</p>
+            <div class="swatches" aria-label="Built-in themes">
+              <i style="--c:#ff4fa3" title="Pink"></i><i style="--c:#9b5cff" title="Purple"></i><i style="--c:#3b9cff" title="Blue"></i>
+              <i style="--c:#ff3b4f" title="Red"></i><i style="--c:#25d98f" title="Emerald"></i><i class="rainbow" title="Rainbow"></i>
+            </div>
+          </article>
+
+          <article class="card c-f reveal">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+            <h3>Config profiles</h3>
+            <p>Save your whole setup as a profile and switch looks in a click. Build one for screenshots, one for daily play, one for recording.</p>
+          </article>
+
+          <article class="card c-g reveal">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 18a8 8 0 1116 0"/><path d="M12 18l4-6"/></svg></div>
+            <h3>Built to run smooth</h3>
+            <p>Shader quality, render distance and a performance module let you trade beauty for frames, per effect, whenever you want.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MODULE MARQUEE ============ -->
+    <section class="section section-tight" id="modules">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker reveal">Modules</p>
+          <h2 class="h2 reveal">Everything is a module.<br><span class="soft">Everything is tunable.</span></h2>
+        </header>
+      </div>
+      <div class="marquee reveal" aria-hidden="true">
+        <div class="track" data-dir="left">
+          <span>Custom Water</span><span>Enchantment Glow</span><span>Block Highlights</span><span>Item Glow</span><span>Hand Shaders</span><span>Hand Outline</span><span>Environmental Effects</span><span>Ghost Pet</span><span>Custom Skies</span><span>Clouds</span><span>Fog</span><span>Aurora</span>
+        </div>
+        <div class="track" data-dir="right">
+          <span>Bloom</span><span>Reflections</span><span>Wet Surfaces</span><span>Ambient Occlusion</span><span>Color Grading</span><span>Tonemapping</span><span>Lens &amp; Film</span><span>Fireflies</span><span>Motion Trails</span><span>Block Shockwave</span><span>Halo Crown</span><span>Camera Effects</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section" id="gallery">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker reveal">Gallery</p>
+          <h2 class="h2 reveal">See it for yourself.</h2>
+        </header>
+
+        <div class="shots">
+          <figure class="shot tilt reveal wide" data-missing="Add shot-ingame.png">
+            <img src="shot-ingame.png" alt="Sinister Client in game with the click GUI open" loading="lazy" onerror="this.parentElement.classList.add('missing')">
+            <figcaption>The click GUI, in game</figcaption>
+          </figure>
+          <figure class="shot tilt reveal" data-missing="Add shot-modules.png">
+            <img src="shot-modules.png" alt="The Visuals module list" loading="lazy" onerror="this.parentElement.classList.add('missing')">
+            <figcaption>The Visuals module list</figcaption>
+          </figure>
+          <figure class="shot tilt reveal" data-missing="Add shot-visuals.png">
+            <img src="shot-visuals.png" alt="Bloom, reflections and tonemapping enabled" loading="lazy" onerror="this.parentElement.classList.add('missing')">
+            <figcaption>Bloom, reflections and tonemapping on</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING (rendered from main.js CONFIG) ============ -->
+    <section class="section" id="pricing">
+      <div class="wrap">
+        <header class="section-head center">
+          <p class="kicker reveal">Pricing</p>
+          <h2 class="h2 reveal">Pick your way in.</h2>
+        </header>
+        <div class="plans stagger" id="plans"></div>
+        <p class="fineprint reveal">Prices are placeholders until you edit them in <code>main.js</code>.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="wrap narrow">
+        <header class="section-head">
+          <p class="kicker reveal">FAQ</p>
+          <h2 class="h2 reveal">Questions, answered.</h2>
+        </header>
+        <div class="faq stagger">
+          <details class="reveal">
+            <summary>What is Sinister Client?</summary>
+            <p>A Minecraft client focused on how the game looks. It adds a post-processing stack (bloom, reflections, tonemapping, colour grading and more), atmosphere and particle effects, and a themeable interface.</p>
+          </details>
+          <details class="reveal">
+            <summary>Which Minecraft versions are supported?</summary>
+            <p id="faq-versions">Edit this answer in <code>index.html</code> to list the versions and loaders you support.</p>
+          </details>
+          <details class="reveal">
+            <summary>Will it hurt my FPS?</summary>
+            <p>Every effect is its own module, so you only pay for what you turn on. Shader Quality, Render Distance and Performance settings let you tune the balance, and config profiles make it easy to keep a light and a heavy setup side by side.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can I make it match my setup?</summary>
+            <p>Yes. Choose from built-in themes (Pink, Purple, Blue, Red, Emerald, Rainbow), create a custom theme, adjust accent colours, UI transparency and scale, and save everything as a profile.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can I use it on any server?</summary>
+            <p>Server rules differ. Check the rules of any server before you use a client on it. You are responsible for how you use the software.</p>
+          </details>
+          <details class="reveal">
+            <summary>How do I get support?</summary>
+            <p>Open a ticket in our Discord and we'll help you out.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final">
+      <div class="wrap">
+        <h2 class="mega reveal">Enter the void.</h2>
+        <div class="cta center reveal">
+          <a class="btn btn-primary btn-lg magnetic" data-link="buy" href="#pricing"><span>Get Sinister Client</span></a>
+          <a class="btn btn-ghost btn-lg magnetic" data-link="discord" href="#"><span>Join the Discord</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot">
+      <div class="foot-brand">
+        <span class="brand-name">Sinister Client</span>
+        <p>Not affiliated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios.</p>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a data-link="discord" href="#">Discord</a>
+        <a data-link="terms" href="#">Terms</a>
+        <a data-link="privacy" href="#">Privacy</a>
+      </nav>
+      <p class="copy">&copy; <span id="year"></span> Sinister Client</p>
+    </div>
+  </footer>
+
+  <script src="void.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
